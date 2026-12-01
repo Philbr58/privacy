@@ -2,3 +2,4 @@
 
 - [Calendar](calendar/)
 - [Sandbox](sandbox/)
+- [Wayfare](wayfare/)
