@@ -1,15 +1,17 @@
 # Calendar – Privacy Policy
 
-*Last updated: 8 December 2026*
+*Last updated: 9 December 2026*
 
 Calendar (`uk.philbrown.calendar`) is a calendar viewer and editor for Android phones, with a
 companion app for Wear OS watches. It is published by philbrown.uk.
 
 ## Summary
 
-Calendar does not collect, share or sell any personal data. It has no accounts, no analytics,
-no advertising and no internet access of its own. To show the full address of an event's
-location, it uses Android's built-in address lookup, described below.
+Calendar does not share or sell any personal data, and the developer receives none. It has no
+accounts, no analytics and no advertising. The only data it sends off your phone is for event
+locations: what you type in an event's location goes to Google Maps for place suggestions and
+map previews, and Android's built-in address lookup may also send it to Google. Both are
+described below, and the Google Maps features can be turned off in Settings.
 
 ## Calendar data
 
@@ -27,6 +29,21 @@ is provided by Google Play services, which sends the text to Google to find the 
 Google's own privacy policy. The app only passes the text to Android and does not send it
 anywhere itself. Results are kept in memory until the app closes. The home area's name and map
 position are stored on your device with your other settings.
+
+## Google Maps place suggestions and map previews
+
+While you type in an event's Location field, the app sends the text to the Google Maps Places
+API to suggest matching places, together with your phone's language and region, and a point to
+rank results near. That point is your phone's approximate position if you allow the app to use
+your location, or otherwise the home area from Settings. When you pick a suggestion, the app asks
+Google for that place's address and map position. When you open an event whose location has been
+matched to a place, the app fetches a map image of that position from the Google Maps Static
+API. Google receives these requests, along with your phone's IP address, under the
+[Google Privacy Policy](https://policies.google.com/privacy). The app keeps suggestions and map
+images in memory only, until it closes.
+
+You can turn these features off under Settings > Google Maps. Nothing is then sent to Google
+Maps by the app.
 
 Tapping Map, Directions or a link in the location opens it in another app, such as your map app
 or browser, which then handles it under its own privacy policy.
@@ -52,6 +69,10 @@ backup to your Google account, as it does for other apps.
 ## Permissions
 
 - **Calendar (read and write):** to show your events and let you create, edit and delete them.
+- **Internet:** for the Google Maps place suggestions and map previews described above.
+- **Approximate location (optional):** asked for once, the first time you edit a location, to
+  rank place suggestions near where you are. It is only read while you are typing a location in
+  the app, never in the background, and it is not stored. Suggestions still work without it.
 - **Network state, wake lock, run at startup, foreground service:** these come from Google Play
   services and Android's background-work library. They keep the watch summary up to date.
 
