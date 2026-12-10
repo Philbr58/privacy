@@ -1,6 +1,6 @@
 # Calendar – Privacy Policy
 
-*Last updated: 9 December 2026*
+*Last updated: 10 December 2026*
 
 Calendar (`uk.philbrown.calendar`) is a calendar viewer and editor for Android phones, with a
 companion app for Wear OS watches. It is published by philbrown.uk.
@@ -39,14 +39,23 @@ your location, or otherwise the home area from Settings. When you pick a suggest
 Google for that place's address and map position. When you open an event whose location has been
 matched to a place, the app fetches a map image of that position from the Google Maps Static
 API. Google receives these requests, along with your phone's IP address, under the
-[Google Privacy Policy](https://policies.google.com/privacy). The app keeps suggestions and map
-images in memory only, until it closes.
+[Google Privacy Policy](https://policies.google.com/privacy). The app keeps suggestions in memory
+only, until it closes. Map images are also kept in the app's cache on your phone for as long as
+Google allows (currently a day), so reopening an event doesn't fetch its map again.
 
 You can turn these features off under Settings > Google Maps. Nothing is then sent to Google
 Maps by the app.
 
 Tapping Map, Directions or a link in the location opens it in another app, such as your map app
 or browser, which then handles it under its own privacy policy.
+
+## Sharing and importing events
+
+When you share an event, as text or as a calendar (.ics) file, it goes only to the app you pick,
+which then handles it under its own privacy policy. The .ics file is written to the app's cache
+on your phone just for that share. When another app asks Calendar to add an event, or you open
+an .ics file with it, the app reads it on your phone and shows it in the edit screen. Nothing is
+saved until you tap Save.
 
 ## Watch companion
 
@@ -57,7 +66,9 @@ direct Bluetooth connection, but when the devices aren't directly connected Goog
 services may relay the data over an encrypted connection. The data is only delivered to watches
 paired with your phone and signed into your account. It is never sent to the developer or
 anyone else. In the other direction, the watch app tells the phone its version number and
-the watch's device name, which the phone shows under Settings > About.
+the watch's device name, which the phone shows under Settings > About. When you tap "Open on
+phone" on the watch, it asks the phone, through Google's Wear OS services, to open that event,
+identified by its event number and start time.
 
 ## Settings
 
