@@ -43,7 +43,9 @@ for a day, Wayfare also asks Google for its map position and stores it with that
 suggestions for the day's restaurants and hotels can be ranked near it; that position is then
 sent with those suggestion requests. When you pick a restaurant, bar or place for an entry,
 Wayfare likewise asks for its map position and stores it with the entry, to show it on the
-trip map. Google receives these requests,
+trip map. If you tap Find them under a trip's map, Wayfare sends the names of that trip's
+restaurants, bars and places that have no map position yet to Google, each with its day's map
+position, to look them up; it stores only the positions you tick. Google receives these requests,
 along with your phone's IP address, under the
 [Google Privacy Policy](https://policies.google.com/privacy). Nothing else from your journal is
 sent: not the rest of the entry, its date or photos, and never your phone's own location. Suggestions are kept in
