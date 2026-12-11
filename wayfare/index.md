@@ -10,8 +10,9 @@ philbrown.uk.
 
 Wayfare does not collect, share or sell any data. It has no accounts, no analytics and no
 advertising. Everything you record stays on your phone unless you choose to save a copy
-somewhere else. The only thing that goes over the internet is the text you type into a place
-field, to suggest matching places (see Place suggestions below), and you can turn that off.
+somewhere else. The only things that go over the internet are the text you type into a place
+field, to suggest matching places, and the map of a trip when you open it (see Place
+suggestions and the trip map below). You can turn both off.
 
 ## Your journal
 
@@ -32,7 +33,7 @@ Android.
   or sent anywhere, and only the photos you tick are copied into the journal. On Android 14
   and later you can let Wayfare see only the photos you select.
 
-## Place suggestions
+## Place suggestions and the trip map
 
 While you type a restaurant, bar, place, town or hotel name into an entry or a day's details,
 Wayfare sends the text you have typed to the Google Maps Places API to suggest matching places,
@@ -46,8 +47,12 @@ along with your phone's IP address, under the
 sent: not the rest of the entry, its date or photos, and never your phone's own location. Suggestions are kept in
 memory only while you type.
 
-You can turn place suggestions off in the Home menu (Place suggestions). Wayfare then sends
-nothing over the internet.
+When you open a trip's map, the map is drawn by Google Maps, part of Google Play services on
+your phone, which downloads the map for the area on screen from Google. The trip's places are
+marked on it on your phone. Google Maps' use of data is covered by the Google Privacy Policy.
+
+You can turn place suggestions and the map off in the Home menu (Place suggestions and map).
+Wayfare then sends nothing over the internet.
 
 ## Exports, backups and printing
 
@@ -66,11 +71,11 @@ nothing over the internet.
 ## Settings
 
 Your preferences, such as the first day of the week, the backup folder and schedule, and
-whether place suggestions are on, are stored on your phone.
+whether place suggestions and the map are on, are stored on your phone.
 
 ## Permissions
 
-- **Internet:** only for place suggestions, described above.
+- **Internet:** only for place suggestions and the trip map, described above.
 - **Photos and videos (read):** for From <date>, to find the photos taken on a given day. On
   Android 12 and earlier this is the storage permission.
 - **Network state, wake lock, run at startup, foreground service:** these come from Android's
