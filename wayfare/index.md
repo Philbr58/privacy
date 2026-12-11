@@ -16,7 +16,8 @@ field, to suggest matching places (see Place suggestions below), and you can tur
 ## Your journal
 
 Your trips, day details and entries are stored in the app's private storage on your phone.
-Entries include their text, ratings, prices, times and photos. Photos you add are copied into
+Entries include their text, ratings, prices, times and photos. A day's details can include
+the map position of its town, when it was picked from place suggestions. Photos you add are copied into
 that storage, reduced in size, so the journal doesn't depend on your gallery. Android's own
 backup is turned off for Wayfare, so the journal is not copied to your Google account by
 Android.
@@ -36,10 +37,13 @@ Android.
 While you type a restaurant, bar, place, town or hotel name into an entry or a day's details,
 Wayfare sends the text you have typed to the Google Maps Places API to suggest matching places,
 together with your phone's language and region. When you pick a suggestion, Wayfare tells
-Google which one you picked, and puts its name in the field. Google receives these requests,
+Google which one you picked, and puts its name in the field. When you pick the town or place
+for a day, Wayfare also asks Google for its map position and stores it with that day, so that
+suggestions for the day's restaurants and hotels can be ranked near it; that position is then
+sent with those suggestion requests. Google receives these requests,
 along with your phone's IP address, under the
 [Google Privacy Policy](https://policies.google.com/privacy). Nothing else from your journal is
-sent: not the rest of the entry, its date, photos or your location. Suggestions are kept in
+sent: not the rest of the entry, its date or photos, and never your phone's own location. Suggestions are kept in
 memory only while you type.
 
 You can turn place suggestions off in the Home menu (Place suggestions). Wayfare then sends
