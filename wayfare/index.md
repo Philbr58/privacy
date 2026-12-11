@@ -1,6 +1,6 @@
 # Wayfare – Privacy Policy
 
-*Last updated: 1 December 2026*
+*Last updated: 11 December 2026*
 
 Wayfare (`uk.philbrown.wayfare`) is a travel and food journal for Android phones. It records
 trips day by day, with notes, meals, drinks, places and photos. It is published by
@@ -8,9 +8,10 @@ philbrown.uk.
 
 ## Summary
 
-Wayfare does not collect, share or sell any data. It has no accounts, no analytics, no
-advertising and no internet access. Everything you record stays on your phone unless you
-choose to save a copy somewhere else.
+Wayfare does not collect, share or sell any data. It has no accounts, no analytics and no
+advertising. Everything you record stays on your phone unless you choose to save a copy
+somewhere else. The only thing that goes over the internet is the text you type into a place
+field, to suggest matching places (see Place suggestions below), and you can turn that off.
 
 ## Your journal
 
@@ -30,6 +31,20 @@ Android.
   or sent anywhere, and only the photos you tick are copied into the journal. On Android 14
   and later you can let Wayfare see only the photos you select.
 
+## Place suggestions
+
+While you type a restaurant, bar, place, town or hotel name into an entry or a day's details,
+Wayfare sends the text you have typed to the Google Maps Places API to suggest matching places,
+together with your phone's language and region. When you pick a suggestion, Wayfare tells
+Google which one you picked, and puts its name in the field. Google receives these requests,
+along with your phone's IP address, under the
+[Google Privacy Policy](https://policies.google.com/privacy). Nothing else from your journal is
+sent: not the rest of the entry, its date, photos or your location. Suggestions are kept in
+memory only while you type.
+
+You can turn place suggestions off in the Home menu (Place suggestions). Wayfare then sends
+nothing over the internet.
+
 ## Exports, backups and printing
 
 - **Export and import:** Wayfare writes a `.wayfare` file containing the chosen part of your
@@ -46,16 +61,17 @@ Android.
 
 ## Settings
 
-Your preferences, such as the first day of the week and the backup folder and schedule, are
-stored on your phone.
+Your preferences, such as the first day of the week, the backup folder and schedule, and
+whether place suggestions are on, are stored on your phone.
 
 ## Permissions
 
+- **Internet:** only for place suggestions, described above.
 - **Photos and videos (read):** for From <date>, to find the photos taken on a given day. On
   Android 12 and earlier this is the storage permission.
 - **Network state, wake lock, run at startup, foreground service:** these come from Android's
   background-work library, which runs the automatic backups and keeps them scheduled after a
-  restart. Wayfare has no internet access; the library uses network state only as a possible
+  restart. Backups never use the internet; the library uses network state only as a possible
   condition for running work, and Wayfare doesn't set one.
 
 ## Children
